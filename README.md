@@ -3,7 +3,7 @@ An end-to-end Natural Language Processing (NLP) and Text Mining project that ana
 
 ---
 
-##📋 Overview
+## 📋 Overview
 Text mining enables product-based companies to examine customer feedback, understand market trends, and enhance customer experience. This project demonstrates a complete data preprocessing pipeline, feature extraction, sentiment analysis, and visual data exploration on Twitter/Social Media text datasets.
 
 ---
